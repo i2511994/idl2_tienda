@@ -1,0 +1,29 @@
+tienda_basica/
+│── app.py
+│── config.py
+│── db.py
+│── requirements.txt
+│
+├── controller/
+│   ├── clientes_controller.py
+│   ├── productos_controller.py
+│   ├── pedidos_controller.py
+│   ├── detallepedidos_controller.py
+│
+├── service/
+│   ├── clientes_service.py
+│   ├── productos_service.py
+│   ├── pedidos_service.py
+│   ├── detallepedidos_service.py
+│
+├── repository/
+│   ├── clientes_repository.py
+│   ├── productos_repository.py
+│   ├── pedidos_repository.py
+│   ├── detallepedidos_repository.py
+│
+└── dao/
+    ├── clientes_dao.py
+    ├── productos_dao.py
+    ├── pedidos_dao.py
+    ├── detallepedidos_dao.py
